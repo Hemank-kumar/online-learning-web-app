@@ -84,3 +84,52 @@ The application provides a detailed and organized collection of topics related t
 -   **Angular:** Core architecture, TypeScript, data binding, and services.
 
 The application features a dark/light mode toggle and a searchable interface to easily navigate through the content.
+
+<!-- repodoc:start -->
+## Installation and setup
+
+To set up the Web Dev Academy environment locally, follow these steps:
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd online-learning-web-app
+   ```
+2. Install the required dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Access the application in your browser at the address provided by the Vite development server (typically `http://localhost:5173`).
+
+## Usage
+
+This application serves as a knowledge base for developers. Once running, users can interact with the interface to browse structured educational content. The application includes a search functionality to filter topics across Frontend, Backend, React, Mobile, and Angular domains, and a theme toggle to switch between light and dark modes.
+
+## Technology stack
+
+- **Frontend:** React 19, Vite, Lucide React (for icons).
+- **Development Tools:** ESLint (configured with React hooks and refresh plugins), Vite build tool, JavaScript.
+
+## Project structure
+
+- `src/`: Core source code including the main application logic (`App.jsx`) and entry point (`main.jsx`).
+- `public/`: Static assets such as icons.
+- `eslint.config.js`: ESLint configuration for code quality.
+- `vite.config.js`: Configuration for the Vite build system.
+
+## Available scripts
+
+- `npm run dev`: Starts the Vite development server.
+- `npm run build`: Compiles the project for production into the `dist` folder.
+- `npm run lint`: Executes the ESLint analysis to identify code quality issues.
+- `npm run preview`: Serves the built production files locally for verification.
+
+## Prerequisites
+
+- Node.js (Version compatible with Vite 7 and React 19 ecosystem).
+- npm (Node Package Manager).
+<!-- repodoc:end -->
